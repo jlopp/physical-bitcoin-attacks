@@ -68,7 +68,8 @@ ISO2_TO_3 = {
     "NL": "NLD", "NO": "NOR", "NZ": "NZL", "PH": "PHL", "PK": "PAK",
     "PL": "POL", "PY": "PRY", "RO": "ROU", "RU": "RUS", "SE": "SWE",
     "SG": "SGP", "TH": "THA", "TR": "TUR", "TT": "TTO", "TW": "TWN",
-    "UA": "UKR", "UG": "UGA", "US": "USA", "VN": "VNM", "ZA": "ZAF",
+    "UA": "UKR", "UG": "UGA", "US": "USA", "VE": "VEN", "VN": "VNM",
+    "BY": "BLR", "ZA": "ZAF",
 }
 
 

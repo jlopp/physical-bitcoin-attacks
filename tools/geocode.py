@@ -629,6 +629,13 @@ GEO = {
     "Norden, Germany": ("Norden", "Lower Saxony", "Germany", "DE", 53.60, 7.20),
     "Sandviken, Sweden": ("Sandviken", "Gävleborg", "Sweden", "SE", 60.62, 16.78),
     "Playa del Inglés, Spain": ("Playa del Inglés", "Canary Islands", "Spain", "ES", 27.76, -15.58),
+    # ---- Added with the 2026-11-22 upstream cross-check ----
+    "Assemini, Sardinia, Italy": ("Assemini", "Sardinia", "Italy", "IT", 39.29, 8.98),
+    "Ardooie, West Flanders, Belgium": ("Ardooie", "West Flanders", "Belgium", "BE", 50.98, 3.20),
+    "Valencia, Carabobo, Venezuela": ("Valencia", "Carabobo", "Venezuela", "VE", 10.16, -68.00),
+    "Lund, Sweden": ("Lund", "", "Sweden", "SE", 55.70, 13.19),
+    "Tenhult, Jönköping, Sweden": ("Tenhult", "Jönköping", "Sweden", "SE", 57.72, 14.32),
+    "Daejeon, South Korea": ("Daejeon", "", "South Korea", "KR", 36.35, 127.39),
 }
 
 

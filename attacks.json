@@ -9044,6 +9044,35 @@
   },
   {
     "date": {
+      "raw": "July 18 2023",
+      "year": 2023
+    },
+    "victim": "62 y/o USDT buyer",
+    "location": "Osaka, Japan",
+    "description": "A 62-year-old man negotiating to buy Tether (USDT) in the 29th-floor lounge of a Naniwa Ward residential tower was sprayed with tear gas and beaten by a masked man who seized the roughly JPY 70,000,000 in cash he had brought for the deal; the seller, who had packed the money into a bag on the attacker's orders, was arrested the same night and four more men were held in September 2023. (second source)",
+    "links": [
+      {
+        "label": "A 62-year-old man negotiating to buy Tether (USDT) in the 29th-floor lounge of a Naniwa Ward residential tower was sprayed with tear gas and beaten by a masked man who seized the roughly JPY 70,000,000 in cash he had brought for the deal; the seller, who had packed the money into a bag on the attacker's orders, was arrested the same night and four more men were held in September 2023.",
+        "url": "http://web.archive.org/web/20250210033016/https://bunshun.jp/articles/-/65666"
+      },
+      {
+        "label": "(original link)",
+        "url": "https://bunshun.jp/articles/-/65666"
+      },
+      {
+        "label": "(second source)",
+        "url": "https://www.ben54.jp/news/569"
+      }
+    ],
+    "city": "Osaka",
+    "region": "",
+    "country": "Japan",
+    "country_code": "JP",
+    "lat": 34.69,
+    "lng": 135.5
+  },
+  {
+    "date": {
       "raw": "July 19 2023",
       "year": 2023
     },
@@ -9141,6 +9170,31 @@
     "country_code": "IN",
     "lat": 12.97,
     "lng": 77.59
+  },
+  {
+    "date": {
+      "raw": "July 25 2023",
+      "year": 2023
+    },
+    "victim": "Gabriele Onali",
+    "location": "Assemini, Sardinia, Italy",
+    "description": "Two masked gunmen entered an Assemini villa at dawn and, holding a 23-year-old online trading expert at gunpoint, ordered him to make an immediate transfer of EUR 1,000,000 in cryptocurrency; he stalled by claiming he could not remember his access codes, and after his father came to his aid and fought the attackers they fled, firing a shot into the air, leaving the money untouched. (second source)",
+    "links": [
+      {
+        "label": "Two masked gunmen entered an Assemini villa at dawn and, holding a 23-year-old online trading expert at gunpoint, ordered him to make an immediate transfer of EUR 1,000,000 in cryptocurrency; he stalled by claiming he could not remember his access codes, and after his father came to his aid and fought the attackers they fled, firing a shot into the air, leaving the money untouched.",
+        "url": "https://www.ansa.it/sardegna/notizie/2023/07/28/tentata-rapina-in-casa-banditi-in-fuga-sparano-in-aria_e5be9a67-e6e9-4d17-9412-a3f99fcd3c2f.html"
+      },
+      {
+        "label": "(second source)",
+        "url": "https://www.unionesarda.it/en/sardinia/assemini-attempted-robbery-family-at-gunpoint-bbgxmvv8"
+      }
+    ],
+    "city": "Assemini",
+    "region": "Sardinia",
+    "country": "Italy",
+    "country_code": "IT",
+    "lat": 39.29,
+    "lng": 8.98
   },
   {
     "date": {
@@ -10262,6 +10316,31 @@
     "country_code": "US",
     "lat": 33.52,
     "lng": -86.8
+  },
+  {
+    "date": {
+      "raw": "March 13 2024",
+      "year": 2024
+    },
+    "victim": "Two USDT buyers",
+    "location": "Seoul, South Korea",
+    "description": "Six men lured two Tether buyers to a café in Yeoksam-dong with an offer of 100,000 USDT below market price and, when the deal moved to the victims' car, two of them posed as Gangnam police officers seizing KRW 134,000,000 in cash over an \"illegal\" transaction; the suspicious buyers called the police and five of the attackers were arrested at the scene, nothing having been taken. (second source)",
+    "links": [
+      {
+        "label": "Six men lured two Tether buyers to a café in Yeoksam-dong with an offer of 100,000 USDT below market price and, when the deal moved to the victims' car, two of them posed as Gangnam police officers seizing KRW 134,000,000 in cash over an \"illegal\" transaction; the suspicious buyers called the police and five of the attackers were arrested at the scene, nothing having been taken.",
+        "url": "https://www.yna.co.kr/view/AKR20240314118000004"
+      },
+      {
+        "label": "(second source)",
+        "url": "https://www.news1.kr/society/incident-accident/5350682"
+      }
+    ],
+    "city": "Seoul",
+    "region": "",
+    "country": "South Korea",
+    "country_code": "KR",
+    "lat": 37.57,
+    "lng": 126.98
   },
   {
     "date": {
@@ -14724,6 +14803,31 @@
   },
   {
     "date": {
+      "raw": "July 9 2025",
+      "year": 2025
+    },
+    "victim": "Kazan crypto blogger",
+    "location": "Kazan, Russia",
+    "description": "Five men and two women lured a crypto blogger out of his Kazan flat with a fake delivery, then beat and tied him and forced him to reveal the passwords to his phone and messaging account, transferring more than RUB 3,200,000 in cryptocurrency and digital assets and taking two watches, RUB 300,000 in cash and other property; seven defendants were convicted in late 2026. (second source)",
+    "links": [
+      {
+        "label": "Five men and two women lured a crypto blogger out of his Kazan flat with a fake delivery, then beat and tied him and forced him to reveal the passwords to his phone and messaging account, transferring more than RUB 3,200,000 in cryptocurrency and digital assets and taking two watches, RUB 300,000 in cash and other property; seven defendants were convicted in late 2026.",
+        "url": "https://epp.genproc.gov.ru/ru/proc_16/mass-media/news/regional/e8722081/"
+      },
+      {
+        "label": "(second source)",
+        "url": "https://www.business-gazeta.ru/news/693868"
+      }
+    ],
+    "city": "Казань",
+    "region": "Татарстан",
+    "country": "Россия",
+    "country_code": "RU",
+    "lat": 55.79,
+    "lng": 49.11
+  },
+  {
+    "date": {
       "raw": "July 10 2025",
       "year": 2025
     },
@@ -14871,6 +14975,31 @@
     "country_code": "RS",
     "lat": 44.82,
     "lng": 20.45
+  },
+  {
+    "date": {
+      "raw": "July 19 2025",
+      "year": 2025
+    },
+    "victim": "Ardooie family",
+    "location": "Ardooie, West Flanders, Belgium",
+    "description": "An old Dutch acquaintance left the door open for two men who burst into a couple's Ardooie home, tied them up and for hours beat, waterboarded and threatened the man with a kitchen knife to obtain his codes, taking about EUR 8,000 in cryptocurrency, valuables and the couple's BMW, in which they abandoned the couple's five-month-old baby a few streets away; the man was hospitalized in critical condition and three suspects went on trial in November 2026. (second source)",
+    "links": [
+      {
+        "label": "An old Dutch acquaintance left the door open for two men who burst into a couple's Ardooie home, tied them up and for hours beat, waterboarded and threatened the man with a kitchen knife to obtain his codes, taking about EUR 8,000 in cryptocurrency, valuables and the couple's BMW, in which they abandoned the couple's five-month-old baby a few streets away; the man was hospitalized in critical condition and three suspects went on trial in November 2026.",
+        "url": "https://www.hbvl.be/binnenland/crypto-fraudeur-urenlang-gefolterd-voor-ogen-partner-daders-ontvoerden-ook-hun-baby-we-snijden-je-kop-eraf/164642069.html"
+      },
+      {
+        "label": "(second source)",
+        "url": "https://focus-wtv.be/nieuws/tot-zeven-jaar-cel-gevorderd-voor-home-invasion-in-ardooie-waarbij-baby-ontvoerd-werd"
+      }
+    ],
+    "city": "Ardooie",
+    "region": "West Flanders",
+    "country": "Belgium",
+    "country_code": "BE",
+    "lat": 50.98,
+    "lng": 3.2
   },
   {
     "date": {
@@ -15476,6 +15605,31 @@
     "country_code": "US",
     "lat": 33.68,
     "lng": -117.79
+  },
+  {
+    "date": {
+      "raw": "September 23 2025",
+      "year": 2025
+    },
+    "victim": "USDT buyer",
+    "location": "Taichung, Taiwan",
+    "description": "A Telegram-directed group advertising fake crypto sales drew a buyer into a car for a face-to-face exchange in Taichung, pepper-sprayed him and seized TWD 1,300,000, and ran into him with their car as he fled; the cell's members were indicted and its leader remanded in custody. (second source)",
+    "links": [
+      {
+        "label": "A Telegram-directed group advertising fake crypto sales drew a buyer into a car for a face-to-face exchange in Taichung, pepper-sprayed him and seized TWD 1,300,000, and ran into him with their car as he fled; the cell's members were indicted and its leader remanded in custody.",
+        "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCHM%2c115%2c%e4%b8%8a%e8%a8%b4%2c838%2c20261029%2c3"
+      },
+      {
+        "label": "(second source)",
+        "url": "https://judgment.judicial.gov.tw/FJUD/data.aspx?ty=JD&id=TCDM%2c115%2c%e8%bb%8d%e8%a8%b4%2c3%2c20260506%2c1"
+      }
+    ],
+    "city": "Taichung",
+    "region": "",
+    "country": "Taiwan",
+    "country_code": "TW",
+    "lat": 24.15,
+    "lng": 120.67
   },
   {
     "date": {
@@ -17238,6 +17392,35 @@
     "country_code": "RS",
     "lat": 44.82,
     "lng": 20.45
+  },
+  {
+    "date": {
+      "raw": "January 23 2026",
+      "year": 2026
+    },
+    "victim": "USDT seller",
+    "location": "Daejeon, South Korea",
+    "description": "A man who had just sold Tether (USDT) face to face for KRW 198,000,000 in cash was robbed of the money in a Daejeon office by the deal's go-between, a friend of more than thirty years, who pinned his arms while an accomplice ran off with the bag; the full sum was recovered and the defendants received suspended sentences in July 2026. (second source)",
+    "links": [
+      {
+        "label": "A man who had just sold Tether (USDT) face to face for KRW 198,000,000 in cash was robbed of the money in a Daejeon office by the deal's go-between, a friend of more than thirty years, who pinned his arms while an accomplice ran off with the bag; the full sum was recovered and the defendants received suspended sentences in July 2026.",
+        "url": "http://web.archive.org/web/20260723014626/https://www.joongdo.co.kr/web/view.php?key=20260722010006601"
+      },
+      {
+        "label": "(original link)",
+        "url": "https://www.joongdo.co.kr/web/view.php?key=20260722010006601"
+      },
+      {
+        "label": "(second source)",
+        "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2289870"
+      }
+    ],
+    "city": "Daejeon",
+    "region": "",
+    "country": "South Korea",
+    "country_code": "KR",
+    "lat": 36.35,
+    "lng": 127.39
   },
   {
     "date": {
@@ -20271,6 +20454,35 @@
   },
   {
     "date": {
+      "raw": "October 1 2026",
+      "year": 2026
+    },
+    "victim": "Lund resident",
+    "location": "Lund, Sweden",
+    "description": "Three teenagers hired to rob a Lund resident of his bitcoin bound him and a second person with duct tape in an apartment on Magistratsvägen before police arrived and arrested them on suspicion of kidnapping and a serious weapons offence; one victim was hospitalized with minor injuries. (second source)",
+    "links": [
+      {
+        "label": "Three teenagers hired to rob a Lund resident of his bitcoin bound him and a second person with duct tape in an apartment on Magistratsvägen before police arrived and arrested them on suspicion of kidnapping and a serious weapons offence; one victim was hospitalized with minor injuries.",
+        "url": "http://web.archive.org/web/20261007203005/https://www.sydsvenskan.se/lund/uppgifter-tonaringar-silvertejpade-man-i-jakt-pa-kryptovaluta/"
+      },
+      {
+        "label": "(original link)",
+        "url": "https://www.sydsvenskan.se/lund/uppgifter-tonaringar-silvertejpade-man-i-jakt-pa-kryptovaluta/"
+      },
+      {
+        "label": "(second source)",
+        "url": "https://www.sverigesradio.se/artikel/misstankt-manniskorov-i-lund-tre-personer-anhallna"
+      }
+    ],
+    "city": "Lund",
+    "region": "",
+    "country": "Sweden",
+    "country_code": "SE",
+    "lat": 55.7,
+    "lng": 13.19
+  },
+  {
+    "date": {
       "raw": "October 5 2026",
       "year": 2026
     },
@@ -20442,6 +20654,31 @@
   },
   {
     "date": {
+      "raw": "October 23 2026",
+      "year": 2026
+    },
+    "victim": "Emanuel Orion Pena Leon",
+    "location": "Valencia, Carabobo, Venezuela",
+    "description": "A 27-year-old merchant lured to a fake USDT exchange in Valencia's Boca de Rio sector was shot twice in the head and robbed of USD 5,000 in cash, a watch and two phones; four men were arrested within two weeks.",
+    "links": [
+      {
+        "label": "A 27-year-old merchant lured to a fake USDT exchange in Valencia's Boca de Rio sector was shot twice in the head and robbed of USD 5,000 in cash, a watch and two phones; four men were arrested within two weeks.",
+        "url": "http://web.archive.org/web/20261110184337/https://elpitazo.net/sucesos/falso-intercambio-de-usdt-sirvio-de-fachada-para-asesinar-a-un-comerciante-en-valencia/"
+      },
+      {
+        "label": "(original link)",
+        "url": "https://elpitazo.net/sucesos/falso-intercambio-de-usdt-sirvio-de-fachada-para-asesinar-a-un-comerciante-en-valencia/"
+      }
+    ],
+    "city": "Valencia",
+    "region": "Carabobo",
+    "country": "Venezuela",
+    "country_code": "VE",
+    "lat": 10.16,
+    "lng": -68.0
+  },
+  {
+    "date": {
       "raw": "October 24 2026",
       "year": 2026
     },
@@ -20485,5 +20722,59 @@
     "country_code": "FR",
     "lat": 46.67,
     "lng": -1.43
+  },
+  {
+    "date": {
+      "raw": "November 11 2026",
+      "year": 2026
+    },
+    "victim": "26 y/o trader",
+    "location": "Minsk, Belarus",
+    "description": "A 38-year-old Minsk man arranged a cryptocurrency exchange with a 26-year-old acquaintance and, getting into his car at midnight, threatened him with a pistol and demanded his money; he fled with USD 2,000 in cash, which police recovered along with a Beretta pistol and ammunition when they arrested him.",
+    "links": [
+      {
+        "label": "A 38-year-old Minsk man arranged a cryptocurrency exchange with a 26-year-old acquaintance and, getting into his car at midnight, threatened him with a pistol and demanded his money; he fled with USD 2,000 in cash, which police recovered along with a Beretta pistol and ammunition when they arrested him.",
+        "url": "http://web.archive.org/web/20261118064930/https://nashaniva.com/en/409369"
+      },
+      {
+        "label": "(original link)",
+        "url": "https://nashaniva.com/en/409369"
+      }
+    ],
+    "city": "Мінск",
+    "region": "",
+    "country": "Беларусь",
+    "country_code": "BY",
+    "lat": 53.9,
+    "lng": 27.56
+  },
+  {
+    "date": {
+      "raw": "November 18 2026",
+      "year": 2026
+    },
+    "victim": "Tenhult couple",
+    "location": "Tenhult, Jönköping, Sweden",
+    "description": "Several attackers broke into a home in central Tenhult during the night, assaulted one of the two occupants and forced them to transfer their cryptocurrency to another account before tying them up and leaving; police are investigating the case as aggravated robbery and no arrests had been made as of November 18, 2026. (second source)",
+    "links": [
+      {
+        "label": "Several attackers broke into a home in central Tenhult during the night, assaulted one of the two occupants and forced them to transfer their cryptocurrency to another account before tying them up and leaving; police are investigating the case as aggravated robbery and no arrests had been made as of November 18, 2026.",
+        "url": "http://web.archive.org/web/20261118065506/https://polisen.se/aktuellt/handelser/2026/november/18/18-november-07.37-sammanfattning-natt-jonkopings-lan/"
+      },
+      {
+        "label": "(original link)",
+        "url": "https://polisen.se/aktuellt/handelser/2026/november/18/18-november-07.37-sammanfattning-natt-jonkopings-lan/"
+      },
+      {
+        "label": "(second source)",
+        "url": "https://www.svt.se/nyheter/lokalt/jonkoping/ran-i-tenhult-under-natten"
+      }
+    ],
+    "city": "Tenhult",
+    "region": "Jönköping",
+    "country": "Sweden",
+    "country_code": "SE",
+    "lat": 57.72,
+    "lng": 14.32
   }
 ]
