@@ -455,6 +455,31 @@
   },
   {
     "date": {
+      "raw": "September 14 2017",
+      "year": 2017
+    },
+    "victim": "Şükrü Mert Ersoy",
+    "location": "Serik, Antalya, Turkey",
+    "description": "Turkey's first \"bitcoin murder\": five men lured a 22-year-old bitcoin holder to an isolated spot, killed him by neck compression and tried to transfer his bitcoin; four suspects were sentenced to life.",
+    "links": [
+      {
+        "label": "Turkey's first \"bitcoin murder\": five men lured a 22-year-old bitcoin holder to an isolated spot, killed him by neck compression and tried to transfer his bitcoin; four suspects were sentenced to life.",
+        "url": "http://web.archive.org/web/20261127194938/https://www.hurriyetdailynews.com/family-seeks-bitcoins-of-man-who-was-killed-for-virtual-currency-in-turkeys-antalya-124778"
+      },
+      {
+        "label": "(original link)",
+        "url": "https://www.cnnturk.com/turkiye/kayitlara-gecen-ilk-bitcoin-cinayeti-saniklarina-ceza-yagdi-933962"
+      }
+    ],
+    "city": "Serik",
+    "region": "Antalya",
+    "country": "Turkey",
+    "country_code": "TR",
+    "lat": 36.92,
+    "lng": 31.1
+  },
+  {
+    "date": {
       "raw": "October 2017",
       "year": 2017
     },
@@ -6714,6 +6739,31 @@
   },
   {
     "date": {
+      "raw": "June 6 2022",
+      "year": 2022
+    },
+    "victim": "A. R.",
+    "location": "Metn Expressway, Mount Lebanon, Lebanon",
+    "description": "A man was robbed at gunpoint of USD 170,000 in cash and his phone by a gang who lured him with a fake offer to sell digital currency; all identified members were arrested in July 2022.",
+    "links": [
+      {
+        "label": "A man was robbed at gunpoint of USD 170,000 in cash and his phone by a gang who lured him with a fake offer to sell digital currency; all identified members were arrested in July 2022.",
+        "url": "http://web.archive.org/web/20220809084227/https://www.lbcgroup.tv/news/lebanon-security/656728/%D8%A8%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D9%85%D8%AA%D8%B2%D8%A7%D9%85%D9%86%D8%A9-%D8%AF%D9%82%D9%8A%D9%82%D8%A9-%D8%B4%D8%B9%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D8%AA%D9%88%D9%82%D9%81-%D8%AC%D9%85%D9%8A%D8%B9-%D8%A3%D9%81%D8%B1%D8%A7/ar"
+      },
+      {
+        "label": "(original link)",
+        "url": "https://www.sawtbeirut.com/lebanon-news/%D8%B9%D8%B5%D8%A7%D8%A8%D8%A9-%D9%82%D8%A7%D9%85%D8%AA-%D8%A8%D8%B3%D9%84%D8%A8-%D9%85%D8%A8%D9%84%D8%BA-170-%D8%A3%D9%84%D9%81-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A3%D9%85%D9%8A%D8%B1%D9%83%D9%8A/"
+      }
+    ],
+    "city": "Metn Expressway",
+    "region": "Mount Lebanon",
+    "country": "Lebanon",
+    "country_code": "LB",
+    "lat": 33.88,
+    "lng": 35.6
+  },
+  {
+    "date": {
       "raw": "June 2022",
       "year": 2022
     },
@@ -8419,6 +8469,31 @@
   },
   {
     "date": {
+      "raw": "March 21 2023",
+      "year": 2023
+    },
+    "victim": "Chinese company executive",
+    "location": "Higashi-Ikebukuro, Tokyo, Japan",
+    "description": "Five men posing as gas inspectors bound and beat a Chinese executive and a woman to force them to reveal passwords to ~JPY 200 million in crypto; the executive was injured, one attacker died, and the man who ordered the attack was later sentenced.",
+    "links": [
+      {
+        "label": "Five men posing as gas inspectors bound and beat a Chinese executive and a woman to force them to reveal passwords to ~JPY 200 million in crypto; the executive was injured, one attacker died, and the man who ordered the attack was later sentenced.",
+        "url": "http://web.archive.org/web/20260921232727/https://www.bengo4.com/c_18/n_19589/"
+      },
+      {
+        "label": "(original link)",
+        "url": "https://bunshun.jp/articles/-/66458"
+      }
+    ],
+    "city": "Higashi-Ikebukuro",
+    "region": "Tokyo",
+    "country": "Japan",
+    "country_code": "JP",
+    "lat": 35.73,
+    "lng": 139.72
+  },
+  {
+    "date": {
       "raw": "March 29 2023",
       "year": 2023
     },
@@ -9470,6 +9545,31 @@
     "country_code": "SE",
     "lat": 59.2,
     "lng": 17.63
+  },
+  {
+    "date": {
+      "raw": "October 2023",
+      "year": 2023
+    },
+    "victim": "D. D.",
+    "location": "Alanya, Antalya, Turkey",
+    "description": "Four foreigners forced a tourist travelling with crypto-exchange friends into a car at gunpoint and extorted USD 15,000 in crypto; three suspects were arrested in Mahmutlar with firearms and three \"physical bitcoins\".",
+    "links": [
+      {
+        "label": "Four foreigners forced a tourist travelling with crypto-exchange friends into a car at gunpoint and extorted USD 15,000 in crypto; three suspects were arrested in Mahmutlar with firearms and three \"physical bitcoins\".",
+        "url": "http://web.archive.org/web/20231028202416/https://www.ntv.com.tr/turkiye/alanyada-silah-zoruyla-kripto-para-hirsizligi,kJoJGdQee0aFicDtvPsPIA"
+      },
+      {
+        "label": "(original link)",
+        "url": "https://www.iha.com.tr/antalya-haberleri/alanyada-kripto-para-gaspi-iddiasina-3-gozalti-39422719"
+      }
+    ],
+    "city": "Alanya",
+    "region": "Antalya",
+    "country": "Turkey",
+    "country_code": "TR",
+    "lat": 36.54,
+    "lng": 31.99
   },
   {
     "date": {
@@ -11004,6 +11104,31 @@
     "country_code": "PH",
     "lat": 14.59,
     "lng": 120.98
+  },
+  {
+    "date": {
+      "raw": "June 20 2024",
+      "year": 2024
+    },
+    "victim": "Unidentified man",
+    "location": "Furn el-Chebbak, Beirut, Lebanon",
+    "description": "Police foiled an armed robbery of a buyer lured by the promise of buying a digital currency; the attacker pepper-sprayed the victim and confessed to other similar robberies.",
+    "links": [
+      {
+        "label": "Police foiled an armed robbery of a buyer lured by the promise of buying a digital currency; the attacker pepper-sprayed the victim and confessed to other similar robberies.",
+        "url": "http://web.archive.org/web/20240702172238/https://www.annahar.com/arabic/section/77-%D9%85%D8%AC%D8%AA%D9%85%D8%B9/326638/%D9%81%D9%8A--%D9%81%D8%B1%D9%86-%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D9%83-%D8%AD%D8%A7%D9%88%D9%84-%D8%B3%D9%84%D8%A8%D9%87-2000-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D9%85%D8%A7%D8%AF%D8%A9-%D8%B1%D8%B0%D8%A7%D8%B0-%D8%A7%D9%84%D9%81%D9%84%D9%81%D9%84"
+      },
+      {
+        "label": "(original link)",
+        "url": "https://www.lebanondebate.com/article/654589"
+      }
+    ],
+    "city": "Furn el-Chebbak",
+    "region": "Beirut",
+    "country": "Lebanon",
+    "country_code": "LB",
+    "lat": 33.87,
+    "lng": 35.53
   },
   {
     "date": {
@@ -13834,6 +13959,31 @@
     "country_code": "RU",
     "lat": 56.18,
     "lng": 107.45
+  },
+  {
+    "date": {
+      "raw": "April 8 2025",
+      "year": 2025
+    },
+    "victim": "Unidentified man",
+    "location": "Antelias, Metn, Lebanon",
+    "description": "Three men robbed at gunpoint a man lured by a fake offer to sell digital currency, taking USD 350,000 in cash; two suspects and the broker who lured the victims were arrested in April 2025.",
+    "links": [
+      {
+        "label": "Three men robbed at gunpoint a man lured by a fake offer to sell digital currency, taking USD 350,000 in cash; two suspects and the broker who lured the victims were arrested in April 2025.",
+        "url": "http://web.archive.org/web/20251107163441/https://www.annahar.com/lebanon/society/211699/%D9%81%D9%8A-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%AE%D8%A7%D8%B7%D9%81%D8%A9-%D8%AA%D9%88%D9%82%D9%8A%D9%81-%D8%B9%D8%B5%D8%A7%D8%A8%D8%A9-%D8%B3%D8%B1%D9%82%D8%AA-350-%D8%A3%D9%84%D9%81-%D8%AF%D9%88%D9%84%D8%A7%D8%B1-%D9%85%D9%86-%D9%85%D9%88%D8%A7%D8%B7%D9%86-%D9%81%D9%8A-%D8%A3%D9%86%D8%B7%D9%84%D9%8A%D8%A7%D8%B3"
+      },
+      {
+        "label": "(original link)",
+        "url": "https://janoubia.com/2025/04/27/%D9%82%D9%88%D9%89-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%AA%D9%88%D9%82%D9%8A%D9%81-%D8%B9%D8%B5%D8%A7%D8%A8%D8%A9-%D9%86%D9%81%D8%B0%D8%AA-%D8%B9%D9%85%D9%84%D9%8A%D9%91%D8%A7%D8%AA-%D8%B3%D9%84%D8%A8/"
+      }
+    ],
+    "city": "Antelias",
+    "region": "Metn",
+    "country": "Lebanon",
+    "country_code": "LB",
+    "lat": 33.92,
+    "lng": 35.59
   },
   {
     "date": {
@@ -18595,6 +18745,31 @@
   },
   {
     "date": {
+      "raw": "March 31 2026",
+      "year": 2026
+    },
+    "victim": "Andrew Oliver",
+    "location": "Sloane Square, London, United Kingdom",
+    "description": "Three balaclava-clad men forced their way into a businessman's flat, beat and bound him, and transferred ~USD 1.3 million in PAXG from his Coinbase account; one attacker pleaded guilty in 2026.",
+    "links": [
+      {
+        "label": "Three balaclava-clad men forced their way into a businessman's flat, beat and bound him, and transferred ~USD 1.3 million in PAXG from his Coinbase account; one attacker pleaded guilty in 2026.",
+        "url": "http://web.archive.org/web/20261109215650/https://courtnewsuk.co.uk/sloane-square-raiders-stole-1m-in-crypto-currency/"
+      },
+      {
+        "label": "(original link)",
+        "url": "https://www.dailymail.co.uk/news/article-16315093/Wealthy-businessman-cryptocurrency-raid-court.html"
+      }
+    ],
+    "city": "Sloane Square",
+    "region": "London",
+    "country": "United Kingdom",
+    "country_code": "GB",
+    "lat": 51.49,
+    "lng": -0.16
+  },
+  {
+    "date": {
       "raw": "April 2026",
       "year": 2026
     },
@@ -20697,6 +20872,56 @@
     "country_code": "KR",
     "lat": 36.79,
     "lng": 127.0
+  },
+  {
+    "date": {
+      "raw": "October 26 2026",
+      "year": 2026
+    },
+    "victim": "29 y/o sole trader",
+    "location": "Saint Petersburg, Russia",
+    "description": "Two men lured a crypto holder to a flat, drugged and tortured him with a hot iron and a cleaver to obtain access to his wallets, stealing at least RUB 82.6 million; a suspect was arrested in November 2026.",
+    "links": [
+      {
+        "label": "Two men lured a crypto holder to a flat, drugged and tortured him with a hot iron and a cleaver to obtain access to his wallets, stealing at least RUB 82.6 million; a suspect was arrested in November 2026.",
+        "url": "http://web.archive.org/web/20261127202425/https://www.dp.ru/a/2026/11/20/sud-v-peterburge-otpravil"
+      },
+      {
+        "label": "(original link)",
+        "url": "https://www.dp.ru/a/2026/11/20/sud-v-peterburge-otpravil"
+      }
+    ],
+    "city": "Saint Petersburg",
+    "region": "",
+    "country": "Russia",
+    "country_code": "RU",
+    "lat": 59.94,
+    "lng": 30.32
+  },
+  {
+    "date": {
+      "raw": "October 30 2026",
+      "year": 2026
+    },
+    "victim": "I. K.",
+    "location": "Budva, Montenegro",
+    "description": "A Ukrainian man was robbed at gunpoint of EUR 18,800 during an arranged crypto-for-cash exchange; two 19-year-olds were arrested in Mojkovac in November 2026.",
+    "links": [
+      {
+        "label": "A Ukrainian man was robbed at gunpoint of EUR 18,800 during an arranged crypto-for-cash exchange; two 19-year-olds were arrested in Mojkovac in November 2026.",
+        "url": "http://web.archive.org/web/20261109145754/https://www.vijesti.me/vijesti/crna-hronika/834351/uhapseni-niksicani-osumnjiceni-da-su-drzavljaninu-ukrajine-uz-prijetnju-vatrenim-oruzjem-i-nozem-ukrali-18800-eura"
+      },
+      {
+        "label": "(original link)",
+        "url": "https://www.cdm.me/hronika/uhapseni-niksicani-osumnjiceni-da-su-drzavljaninu-ukrajine-htjeli-da-prodaju-kriptovalute-pa-mu-ukrali-skoro-19-000-eura/"
+      }
+    ],
+    "city": "Budva",
+    "region": "",
+    "country": "Montenegro",
+    "country_code": "ME",
+    "lat": 42.28,
+    "lng": 18.84
   },
   {
     "date": {
