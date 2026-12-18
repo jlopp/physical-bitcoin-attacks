@@ -910,5 +910,83 @@
     "source2_name": "24chasa.bg (first article, Bankya/bitcoins)",
     "confidence": "High",
     "in_reference_list": false
+  },
+  {
+    "id": "WA624",
+    "date": "2024-12",
+    "precision": "month",
+    "city": "Nizhny Novgorod (Sovetsky District, garage complex)",
+    "country": "Russia",
+    "type": "Kidnapping",
+    "assets": [
+      "USDT",
+      "Cash",
+      "Phone"
+    ],
+    "asset_classes": [
+      "USDT",
+      "Cash",
+      "Devices"
+    ],
+    "amount": "About 2,000 USDT, a bank transfer and cash, plus an iPhone 15",
+    "amount_usd": 2000,
+    "description": "One evening after mid-December 2024, a Nizhny Novgorod student was lured to a meeting by Telegram messages sent from the account of a young woman he had been seeing, without her knowledge, by her husband and a friend of his. The two men beat him in front of the building, took his bag, wallet and iPhone, then, threatening to kill him, forced him into their BMW and drove him to a garage complex. There they unlocked his phone with Face ID, emptied his Trust Wallet (about 2,000 USDT) to a wallet created a few minutes earlier and transferred money from his T-Bank account.",
+    "victims": "Nizhny Novgorod student (not named)",
+    "outcome": "On 14 October 2025 the Sovetsky District Court of Nizhny Novgorod convicted the husband's friend of large-scale group robbery (article 162, part 3) and gave him a suspended sentence of 7 years 6 months; the husband's case was separated.",
+    "target": "Personal assets",
+    "target_reason": "Attack driven by marital jealousy; the attackers forcibly emptied the crypto wallet they found on his phone.",
+    "status": "excluded",
+    "criterion": "3.3a",
+    "note": "The sources establish an aim other than obtaining cryptocurrency: the ambush was motivated by marital jealousy, and the attackers only created a wallet on the spot after unlocking the victim's phone via Face ID in a garage and discovering Trust Wallet alongside his banking app.",
+    "missing": "",
+    "last_reviewed": "2026-12-18",
+    "criteria_version": "1.1",
+    "harm": "Victim injured",
+    "confined": true,
+    "weapon": "None",
+    "source1": "https://sudact.ru/regular/doc/UgKNC8W3bCgp/",
+    "source1_name": "Sovetsky District Court of Nizhny Novgorod, judgment No. 1-260/2025 of 14 October 2025 (SudAct)",
+    "source2": "",
+    "source2_name": "",
+    "confidence": "Medium",
+    "in_reference_list": false
+  },
+  {
+    "id": "WA632",
+    "date": "2025-01-07",
+    "precision": "day",
+    "city": "Saransk (Mordovia), an apartment",
+    "country": "Russia",
+    "type": "Extortion",
+    "assets": [
+      "Unspecified cryptocurrency",
+      "Phone"
+    ],
+    "asset_classes": [
+      "Unspecified cryptocurrency",
+      "Devices"
+    ],
+    "amount": "RUB 18,860 drawn from his cryptocurrency and an iPhone 11 (RUB 25,000)",
+    "amount_usd": 190,
+    "description": "On 7 January 2025 in Saransk, a man who was hiding from an acquaintance was lured by a message from one of the attackers, driven to an apartment and beaten during an argument; money was extorted from him. Knowing that he held cryptocurrency, one of the attackers demanded that he convert it; under threat of further violence, the victim converted his cryptocurrency through the Crypto Bot app and transferred RUB 18,860 to a designated account, then had to hand over his iPhone 11 after resetting it.",
+    "victims": "Man from Saransk (not named)",
+    "outcome": "On 15 July 2025 the Oktyabrsky District Court of Saransk convicted one of the attackers of robbery by a group with threat of violence (article 161); the cases of the two others were separated.",
+    "target": "Personal assets",
+    "target_reason": "Victim beaten and then forced to convert and transfer his own cryptocurrency, as the attackers knew he held it.",
+    "status": "excluded",
+    "criterion": "3.3a",
+    "note": "The court judgment establishes an aim other than obtaining cryptocurrency: a former employer lured and beat the victim over alleged employee poaching and an invented RUB 40,000-to-400,000 'protection' debt, and cryptocurrency only arose when the attacker asked if he had any money right then and the victim volunteered he only had ~RUB 18,860 in Crypto Bot, which he cashed out to a Sberbank card.",
+    "missing": "",
+    "last_reviewed": "2026-12-18",
+    "criteria_version": "1.1",
+    "harm": "Victim physically unharmed",
+    "confined": false,
+    "weapon": "None",
+    "source1": "https://sudact.ru/regular/doc/FKbYbi1kInla/",
+    "source1_name": "Oktyabrsky District Court of Saransk, judgment No. 1-122/2025 of 15 July 2025 (SudAct)",
+    "source2": "",
+    "source2_name": "",
+    "confidence": "Medium",
+    "in_reference_list": false
   }
 ]
