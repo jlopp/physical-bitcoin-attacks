@@ -877,5 +877,38 @@
     "source2_name": "Haute Cour, 115年度上訴字第739號 (30.04.2026)",
     "confidence": "Medium",
     "in_reference_list": false
+  },
+  {
+    "id": "WA432",
+    "date": "2026-07-25",
+    "precision": "day",
+    "city": "Bankya (Sofia)",
+    "country": "Bulgaria",
+    "type": "Killing",
+    "assets": [
+      "BTC",
+      "unspecified cryptocurrency"
+    ],
+    "asset_classes": [
+      "BTC",
+      "Unspecified cryptocurrency"
+    ],
+    "amount": "Amount not established; Bulgarian press mentions up to EUR 9,000,000 in bitcoins, a figure not officially confirmed",
+    "amount_usd": null,
+    "description": "On the night of July 25 to 26, 2026, Vladimir Yankov known as \"Zagatoto,\" 56, an importer of coffee and vending machines, was attacked at his home in Bankya, a suburb of Sofia, by two hooded men who had been waiting for him there and had been filmed around the house before his return from dinner. According to investigators cited by the newspaper 24 Chasa, he was beaten and tortured for about three hours and then strangled; the house was then cleaned with bleach and set on fire, and his body was found burned. The theft of large sums from his cryptocurrency wallet is the main line of investigation, as the perpetrators left behind more than 50,000 euros in cash and gold bars in an open safe, as well as his collection of valuable watches.",
+    "victims": "Vladimir Yankov known as \"Zagatoto,\" 56, importer of coffee, tea, and vending machines",
+    "outcome": "Victim killed by strangulation, then his body burned in the fire; suspects identified according to the Interior Minister, investigation ongoing as of summer 2026",
+    "target": "Personal assets",
+    "target_reason": "The victim was tortured and killed at his home for the theft of his personal cryptocurrency wallet, distinct from his vending-machine import business.",
+    "note": "Victim's brother and ex-wife were interviewed https://www.youtube.com/watch?v=rercU0moWhw, they categorically deny that any cryptocurrencies were involved. They also share the incentive that their business had in ordering the kill - two weeks before the murder they had a large disagreement about the future of the company, and the victim was seeking legal advice on how to cut ties with his business partner. Once dead, the business denied his kids any part in continuing the legacy and under Bulgarian law chose to pay them out their fair stake of the company. The problem, as they point out in the interview, is that the actual value of the company is many, many times larger than the fictive value that is accounted for. The ex-wife and her kid therefore feels like they had their property stolen from them.",
+    "harm": "Victim killed",
+    "confined": true,
+    "weapon": "None",
+    "source1": "https://www.24chasa.bg/bulgaria/article/23293574",
+    "source1_name": "24chasa.bg",
+    "source2": "https://www.24chasa.bg/bulgaria/article/23409689",
+    "source2_name": "24chasa.bg (first article, Bankya/bitcoins)",
+    "confidence": "High",
+    "in_reference_list": false
   }
 ]
