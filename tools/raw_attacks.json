@@ -175,6 +175,25 @@
       "raw": "2017",
       "year": 2017
     },
+    "victim": "Bitcoin miner",
+    "location": "Esenler, Istanbul, Turkey",
+    "description": "Two members of the gang behind the November 2017 Istanbul abduction of a 450 BTC holder tied up another victim at gunpoint in Esenler and stole six bitcoin mining machines, USD 1,400 and TRY 300 in cash; police reported the gang had robbed mining rigs from three victims in the district.",
+    "links": [
+      {
+        "label": "Two members of the gang behind the November 2017 Istanbul abduction of a 450 BTC holder tied up another victim at gunpoint in Esenler and stole six bitcoin mining machines, USD 1,400 and TRY 300 in cash; police reported the gang had robbed mining rigs from three victims in the district.",
+        "url": "http://web.archive.org/web/20260722112614/https://www.dailysabah.com/investigations/2017/11/15/turkish-police-detain-gang-who-stole-bitcoins-worth-283m"
+      },
+      {
+        "label": "(original link)",
+        "url": "https://mevzuat.adalet.gov.tr/ictihat/906981200"
+      }
+    ]
+  },
+  {
+    "date": {
+      "raw": "2017",
+      "year": 2017
+    },
     "victim": "Young merchant",
     "location": "Boyacá, Colombia",
     "description": "The \"Los Hackers\" gang used a woman as bait to lure merchants who worked with cryptocurrencies, then abducted and beat a young merchant and demanded he transfer the equivalent of COP 12 million in crypto-assets to a personal wallet, also stealing phones, cash and jewelry; two men were arrested in July 2019 and all five members accepted kidnapping charges.",
@@ -1403,6 +1422,44 @@
   },
   {
     "date": {
+      "raw": "August 2018",
+      "year": 2018
+    },
+    "victim": "Businessman",
+    "location": "Moscow, Russia",
+    "description": "An employee who learned his company head owned 275 BTC plotted with four accomplices to drug, abduct and extort him — with one accomplice also planning to stage a fatal overdose — and handed a bribed acquaintance a sleeping drug for his drink; she warned the target, allowing police to stage the abduction and arrest the gang, who were convicted in April 2020.",
+    "links": [
+      {
+        "label": "An employee who learned his company head owned 275 BTC plotted with four accomplices to drug, abduct and extort him — with one accomplice also planning to stage a fatal overdose — and handed a bribed acquaintance a sleeping drug for his drink; she warned the target, allowing police to stage the abduction and arrest the gang, who were convicted in April 2020.",
+        "url": "http://web.archive.org/web/20220512210424/http://rapsinews.ru/judicial_news/20200414/305707169.html"
+      },
+      {
+        "label": "(original link)",
+        "url": "https://rapsinews.ru/judicial_news/20200414/305707169.html"
+      },
+      {
+        "label": "(more)",
+        "url": "https://forklog.com/news/sud-moskvy-priznal-vinovnymi-organizatorov-pohishheniya-vladeltsa-275-vts"
+      }
+    ]
+  },
+  {
+    "date": {
+      "raw": "August 27 2018",
+      "year": 2018
+    },
+    "victim": "Exchange office employees",
+    "location": "Madrid, Spain",
+    "description": "Two men handed over EUR 90,000 in cash at a Madrid cryptocurrency exchange office to buy bitcoin and, as soon as the BTC arrived on their mobile device, assaulted the employees to snatch back the cash and keep both.",
+    "links": [
+      {
+        "label": "Two men handed over EUR 90,000 in cash at a Madrid cryptocurrency exchange office to buy bitcoin and, as soon as the BTC arrived on their mobile device, assaulted the employees to snatch back the cash and keep both.",
+        "url": "https://www.diariobitcoin.com/espana/policia-espanola-detiene-a-la-banda-del-bitcoin-que-apunalo-a-un-hombre-y-robo-un-local-de-cambio/"
+      }
+    ]
+  },
+  {
+    "date": {
       "raw": "September 2018",
       "year": 2018
     },
@@ -1531,6 +1588,21 @@
       {
         "label": "(original link)",
         "url": "https://sowetourban.co.za/55082/man-beaten-drugged-tortured-coin/"
+      }
+    ]
+  },
+  {
+    "date": {
+      "raw": "November 29 2018",
+      "year": 2018
+    },
+    "victim": "Computer programmer",
+    "location": "Barcelona, Spain",
+    "description": "A computer programmer waiting in a rented office on Carrer de la Independència to buy 15 BTC in person was ambushed when the supposed seller arrived with a masked accomplice who held an unloaded pistol to his head, pinned and beat him, and fled with EUR 18,000 in cash.",
+    "links": [
+      {
+        "label": "A computer programmer waiting in a rented office on Carrer de la Independència to buy 15 BTC in person was ambushed when the supposed seller arrived with a masked accomplice who held an unloaded pistol to his head, pinned and beat him, and fled with EUR 18,000 in cash.",
+        "url": "https://www.poderjudicial.es/search/AN/openDocument/ab3650ec2af662eda0a8778d75e36f0d/20240129"
       }
     ]
   },
@@ -2443,6 +2515,25 @@
       {
         "label": "(original link)",
         "url": "https://www.vernonmorningstar.com/news/suspects-ram-kelowna-business-in-attempt-to-steal-bitcoin-atm/"
+      }
+    ]
+  },
+  {
+    "date": {
+      "raw": "October 8 2020",
+      "year": 2020
+    },
+    "victim": "Crypto conversion courier",
+    "location": "Kuala Lumpur, Malaysia",
+    "description": "After tailing him for days, two men ambushed an employee of a bitcoin-to-cash conversion company in a Kepong mall car park while he was delivering MYR 1.6 million to a client, punching him, spraying a substance in his eyes and snatching the cash bag; three suspects were arrested later that month. (second source)",
+    "links": [
+      {
+        "label": "After tailing him for days, two men ambushed an employee of a bitcoin-to-cash conversion company in a Kepong mall car park while he was delivering MYR 1.6 million to a client, punching him, spraying a substance in his eyes and snatching the cash bag; three suspects were arrested later that month.",
+        "url": "https://www.thestar.com.my/news/nation/2020/10/20/trio-held-over-rm1mil-heist"
+      },
+      {
+        "label": "(second source)",
+        "url": "https://www.utusan.com.my/?p=28062"
       }
     ]
   },
@@ -3390,6 +3481,25 @@
   },
   {
     "date": {
+      "raw": "July 1 2021",
+      "year": 2021
+    },
+    "victim": "Kirill Doronin",
+    "location": "Istanbul, Turkey",
+    "description": "Finiko pyramid co-founder Kirill Doronin was lured to a rented house in Istanbul on the pretext of expanding operations in Turkey, where masked men bound him, suffocated him with a bag and cut his back over 11 to 14 hours while demanding USD 120 million in crypto, releasing him after an associate transferred about 50 million USDT. (second source)",
+    "links": [
+      {
+        "label": "Finiko pyramid co-founder Kirill Doronin was lured to a rented house in Istanbul on the pretext of expanding operations in Turkey, where masked men bound him, suffocated him with a bag and cut his back over 11 to 14 hours while demanding USD 120 million in crypto, releasing him after an associate transferred about 50 million USDT.",
+        "url": "https://kz.kursiv.media/2026-12-22/zhki-lyudi-dikogo-armana-vymogali-milliony-u-sozdateley-finiko-kak-shlo-delo-v-turcii-i-dubae/"
+      },
+      {
+        "label": "(second source)",
+        "url": "https://www.business-gazeta.ru/amp/718712"
+      }
+    ]
+  },
+  {
+    "date": {
       "raw": "July 14 2021",
       "year": 2021
     },
@@ -3799,6 +3909,21 @@
       {
         "label": "(original link)",
         "url": "https://www.rechtspraak.nl/Organisatie-en-contact/Organisatie/Rechtbanken/Rechtbank-Noord-Holland/Nieuws/Paginas/Celstraffen-voor-verdachten-overval-en-roof-cryptovaluta-in-Hoorn.aspx"
+      }
+    ]
+  },
+  {
+    "date": {
+      "raw": "October 4 2021",
+      "year": 2021
+    },
+    "victim": "Two cryptocurrency buyers",
+    "location": "Barcelona, Spain",
+    "description": "A town councillor from Cànoves i Samalús met two cash buyers at Barcelona's Port Olímpic for a fake crypto sale, flashed a fake Guardia Civil badge, pointed a loaded pistol at them to steal their cash and iPhones, and hijacked a taxi at gunpoint during his getaway.",
+    "links": [
+      {
+        "label": "A town councillor from Cànoves i Samalús met two cash buyers at Barcelona's Port Olímpic for a fake crypto sale, flashed a fake Guardia Civil badge, pointed a loaded pistol at them to steal their cash and iPhones, and hijacked a taxi at gunpoint during his getaway.",
+        "url": "https://www.criptonoticias.com/seguridad-bitcoin/politico-espana-usa-arma-placa-policia-robar-usuarios-criptomonedas/"
       }
     ]
   },
@@ -4475,6 +4600,21 @@
       {
         "label": "(original link)",
         "url": "https://www.bladi.net/casablanca-arrestation-extorsion,89868.html"
+      }
+    ]
+  },
+  {
+    "date": {
+      "raw": "January 13 2022",
+      "year": 2022
+    },
+    "victim": "BitBase crypto shop",
+    "location": "L'Hospitalet de Llobregat, Barcelona, Spain",
+    "description": "Minutes before closing time, two armed robbers entered the BitBase cryptocurrency exchange shop on Santa Eulàlia street, threatened the manager, stole euro cash and fled on a motorcycle.",
+    "links": [
+      {
+        "label": "Minutes before closing time, two armed robbers entered the BitBase cryptocurrency exchange shop on Santa Eulàlia street, threatened the manager, stole euro cash and fled on a motorcycle.",
+        "url": "https://elcaso.elnacional.cat/es/noticias/robo-criptomonedas-bitbase-hospitalet-llobregat_860736102.html"
       }
     ]
   },
@@ -5259,6 +5399,29 @@
   },
   {
     "date": {
+      "raw": "May 30 2022",
+      "year": 2022
+    },
+    "victim": "Mining depot & guard",
+    "location": "Hernandarias, Alto Paraná, Paraguay",
+    "description": "Five to seven armed men raided a cryptocurrency mining depot on Ka'a Avenue around 2:20 a.m., overpowered responding Prosegur guard Gabriel Meza Fleitas, loaded mining machines into an unplated van and exchanged gunfire with pursuing police. (second source)",
+    "links": [
+      {
+        "label": "Five to seven armed men raided a cryptocurrency mining depot on Ka'a Avenue around 2:20 a.m., overpowered responding Prosegur guard Gabriel Meza Fleitas, loaded mining machines into an unplated van and exchanged gunfire with pursuing police.",
+        "url": "http://web.archive.org/web/20250811043547/https://www.abc.com.py/este/2022/05/30/toman-por-asalto-un-deposito-y-roban-maquinas-minadoras-de-criptomonedas/"
+      },
+      {
+        "label": "(original link)",
+        "url": "https://www.abc.com.py/este/2022/05/30/toman-por-asalto-un-deposito-y-roban-maquinas-minadoras-de-criptomonedas/"
+      },
+      {
+        "label": "(second source)",
+        "url": "https://www.ultimahora.com/no-avanza-investigacion-cde-robo-maquinas-criptomonedas-n3007138.html"
+      }
+    ]
+  },
+  {
+    "date": {
       "raw": "June 6 2022",
       "year": 2022
     },
@@ -5349,6 +5512,21 @@
       {
         "label": "(original link)",
         "url": "https://indiankanoon.org/doc/5500434/"
+      }
+    ]
+  },
+  {
+    "date": {
+      "raw": "July 2022",
+      "year": 2022
+    },
+    "victim": "Asian investor & girlfriend",
+    "location": "Dubai, United Arab Emirates",
+    "description": "Ten men broke into an Asian investor's villa in Dubai Silicon Oasis at dawn, abducted him and his girlfriend to a Jumeirah Lakes Towers apartment, beat them and transferred 700,000 units of cryptocurrency from his phone wallet; ten defendants were later jailed and fined.",
+    "links": [
+      {
+        "label": "Ten men broke into an Asian investor's villa in Dubai Silicon Oasis at dawn, abducted him and his girlfriend to a Jumeirah Lakes Towers apartment, beat them and transferred 700,000 units of cryptocurrency from his phone wallet; ten defendants were later jailed and fined.",
+        "url": "https://www.gulftoday.ae/news/2023/05/28/10-asians-and-eastern-europeans-jailed-and-fined-in-kidnapping-and-robbery-case"
       }
     ]
   },
@@ -5516,6 +5694,25 @@
       {
         "label": "(original link)",
         "url": "https://livecoins.com.br/pcgo-prende-suspeito-de-sequestro-relampago-que-recebeu-r-100-mil-em-criptomoedas/"
+      }
+    ]
+  },
+  {
+    "date": {
+      "raw": "August 4 2022",
+      "year": 2022
+    },
+    "victim": "Cryptocurrency holder",
+    "location": "Viladecans, Barcelona, Spain",
+    "description": "Attackers who knew the victim held a substantial crypto portfolio grabbed him outside a Viladecans hotel, hooded him in a van with a blade to his neck, pepper-sprayed him and forced him to unlock his phone and transfer EUR 16,000 (~0.77 BTC) before confirming the transaction. (second source)",
+    "links": [
+      {
+        "label": "Attackers who knew the victim held a substantial crypto portfolio grabbed him outside a Viladecans hotel, hooded him in a van with a blade to his neck, pepper-sprayed him and forced him to unlock his phone and transfer EUR 16,000 (~0.77 BTC) before confirming the transaction.",
+        "url": "https://www.poderjudicial.es/search/AN/openDocument/42487bb23e00d5b3a0a8778d75e36f0d/20250210"
+      },
+      {
+        "label": "(second source)",
+        "url": "https://www.poderjudicial.es/search/AN/openDocument/3536458e416e5056a0a8778d75e36f0d/20231120"
       }
     ]
   },
@@ -5721,6 +5918,25 @@
       {
         "label": "(original link)",
         "url": "https://fox5sandiego.com/news/border-report/group-linked-to-9-kidnappings-in-three-states/"
+      }
+    ]
+  },
+  {
+    "date": {
+      "raw": "October 2022",
+      "year": 2022
+    },
+    "victim": "Villa owner & girlfriend",
+    "location": "Dubai, United Arab Emirates",
+    "description": "Three masked men scaled the wall of an Al Barsha villa after midnight, beat the owner with a stun gun and ran a knife over his hands, emptied his safe and forced him to unlock his phone and transfer 75,000 units of cryptocurrency; three men were convicted and jailed in June 2023.",
+    "links": [
+      {
+        "label": "Three masked men scaled the wall of an Al Barsha villa after midnight, beat the owner with a stun gun and ran a knife over his hands, emptied his safe and forced him to unlock his phone and transfer 75,000 units of cryptocurrency; three men were convicted and jailed in June 2023.",
+        "url": "http://web.archive.org/web/20230615193111/https://www.alkhaleej.ae/2023-06-15/%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A9-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D8%AA%D9%83%D8%B4%D9%81-%D8%B9%D8%B5%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D8%B3%D8%B7%D9%88-%D8%A7%D9%84%D8%A2%D8%B3%D9%8A%D9%88%D9%8A%D8%A9/%D8%AD%D9%88%D8%A7%D8%AF%D8%AB-%D9%88%D9%82%D8%B6%D8%A7%D9%8A%D8%A7/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%A7%D9%84%D8%AF%D8%A7%D8%B1"
+      },
+      {
+        "label": "(original link)",
+        "url": "https://www.gulftoday.ae/News/2023/06/14/Three-jailed-and-fined-in-assault-and-theft-case"
       }
     ]
   },
@@ -6059,6 +6275,25 @@
       {
         "label": "(original link)",
         "url": "https://nltimes.nl/2024/08/22/man-convicted-violent-bitcoin-robbery-classified-ad-deal-separate-shooting"
+      }
+    ]
+  },
+  {
+    "date": {
+      "raw": "December 4 2022",
+      "year": 2022
+    },
+    "victim": "José del Rosario Fernández",
+    "location": "Hernandarias, Alto Paraná, Paraguay",
+    "description": "Around eight masked gunmen in two vehicles raided a cryptocurrency mining facility under construction in Paso Itá at 3 a.m., bound and locked up the 38-year-old site manager at gunpoint, and stole mining computer equipment and the CCTV recorder. (second source)",
+    "links": [
+      {
+        "label": "Around eight masked gunmen in two vehicles raided a cryptocurrency mining facility under construction in Paso Itá at 3 a.m., bound and locked up the 38-year-old site manager at gunpoint, and stole mining computer equipment and the CCTV recorder.",
+        "url": "https://www.lanacion.com.py/pais/2022/12/05/hernandarias-a-cara-cubierta-asaltan-local-de-criptomoneda-y-roban-equipos-informaticos/"
+      },
+      {
+        "label": "(second source)",
+        "url": "https://www.laclave.com.py/2022/12/04/banda-de-delincuentes-asalta-futuro-local-de-criptomonedas/"
       }
     ]
   },
@@ -7025,6 +7260,21 @@
   },
   {
     "date": {
+      "raw": "June 23 2023",
+      "year": 2023
+    },
+    "victim": "Shop employee",
+    "location": "Madrid, Spain",
+    "description": "Two minors and an adult disabled a camera at a Madrid shop, forced a pistol into an employee's mouth to make him send EUR 9,000 in bitcoin from the company phone, then bound and gagged him and stole EUR 25,000 in cash; the employee freed himself in time to cancel the BTC transfer, and the two minors were convicted.",
+    "links": [
+      {
+        "label": "Two minors and an adult disabled a camera at a Madrid shop, forced a pistol into an employee's mouth to make him send EUR 9,000 in bitcoin from the company phone, then bound and gagged him and stole EUR 25,000 in cash; the employee freed himself in time to cancel the BTC transfer, and the two minors were convicted.",
+        "url": "https://www.poderjudicial.es/search/AN/openDocument/a51d7292d1250ad0a0a8778d75e36f0d/20250310"
+      }
+    ]
+  },
+  {
+    "date": {
       "raw": "July 2023",
       "year": 2023
     },
@@ -7295,6 +7545,44 @@
   },
   {
     "date": {
+      "raw": "July 31 2023",
+      "year": 2023
+    },
+    "victim": "Robinson Mogaka & Abdulrahaman Juma",
+    "location": "Juja, Kiambu County, Kenya",
+    "description": "Three armed men blocked university student Robinson Mogaka's car on Kenyatta Road, handcuffed him and his friend Abdulrahaman Juma, and forced them to transfer USD 4,300 via Binance plus KES 85,000 before abandoning them; detectives laid a trap two days later and arrested four suspects including two Nairobi police officers.",
+    "links": [
+      {
+        "label": "Three armed men blocked university student Robinson Mogaka's car on Kenyatta Road, handcuffed him and his friend Abdulrahaman Juma, and forced them to transfer USD 4,300 via Binance plus KES 85,000 before abandoning them; detectives laid a trap two days later and arrested four suspects including two Nairobi police officers.",
+        "url": "http://web.archive.org/web/20230812114456/https://www.kenyans.co.ke/news/91847-dci-lays-trap-against-2-cops-who-kidnapped-robbed-student-ksh700k"
+      },
+      {
+        "label": "(original link)",
+        "url": "https://www.the-star.co.ke/news/realtime/2023-08-03-two-cops-among-four-suspects-arrested-over-robbery-with-violence-in-juja"
+      }
+    ]
+  },
+  {
+    "date": {
+      "raw": "August 2023",
+      "year": 2023
+    },
+    "victim": "Three crypto investors",
+    "location": "Cullera, Valencia, Spain",
+    "description": "Lured to a weekend villa party in Cullera by a compatriot, a young Ukrainian crypto investor and his Russian friend were zip-tied, hooded and tortured — one having a fingernail torn out — while accomplices abducted a third friend from their Valencia flat, extracting USD 107,207 in cryptocurrency; two organizers were arrested and eleven international warrants issued.",
+    "links": [
+      {
+        "label": "Lured to a weekend villa party in Cullera by a compatriot, a young Ukrainian crypto investor and his Russian friend were zip-tied, hooded and tortured — one having a fingernail torn out — while accomplices abducted a third friend from their Valencia flat, extracting USD 107,207 in cryptocurrency; two organizers were arrested and eleven international warrants issued.",
+        "url": "http://web.archive.org/web/20240622100818/https://officialpress.es/robo-criptos-valencia/"
+      },
+      {
+        "label": "(original link)",
+        "url": "https://www.elperiodic.com/cullera/fiesta-privada-convierte-pesadilla-torturan-victimas-para-robar-criptomonedas-cullera_962520"
+      }
+    ]
+  },
+  {
+    "date": {
       "raw": "August 1 2023",
       "year": 2023
     },
@@ -7423,6 +7711,25 @@
       {
         "label": "(original link)",
         "url": "https://www.thephuketnews.com/russian-mma-fighter-khusein-twin-brother-arrested-for-kidnap-torture-extortion-in-phuket-89533.php"
+      }
+    ]
+  },
+  {
+    "date": {
+      "raw": "September 14 2023",
+      "year": 2023
+    },
+    "victim": "Cryptocurrency holder",
+    "location": "Nules, Castellón, Spain",
+    "description": "Four attackers armed with a revolver and a stun gun, directed by phone by an instigator, broke into a crypto holder's home in the Nules judicial district, zip-tied and beat him for three hours until he transferred USD 67,610 in cryptocurrencies; suspects were traced via Kraken records and remanded in 2024. (second source)",
+    "links": [
+      {
+        "label": "Four attackers armed with a revolver and a stun gun, directed by phone by an instigator, broke into a crypto holder's home in the Nules judicial district, zip-tied and beat him for three hours until he transferred USD 67,610 in cryptocurrencies; suspects were traced via Kraken records and remanded in 2024.",
+        "url": "https://www.poderjudicial.es/search/AN/openDocument/21ce0ed650575c7ca0a8778d75e36f0d/20250424"
+      },
+      {
+        "label": "(second source)",
+        "url": "https://www.poderjudicial.es/search/AN/openDocument/00b55358af8593a9a0a8778d75e36f0d/20250424"
       }
     ]
   },
@@ -7754,6 +8061,25 @@
       "raw": "2024",
       "year": 2024
     },
+    "victim": "Cryptocurrency buyer",
+    "location": "Jaén, Andalusia, Spain",
+    "description": "A buyer who travelled from Barcelona with EUR 200,000 in cash to purchase cryptocurrency was lured into a vacant former law office in central Jaén, held at gunpoint, zip-tied and robbed of the cash; two suspects were arrested in Jaén and Málaga in November 2024 with a revolver and hardware wallets.",
+    "links": [
+      {
+        "label": "A buyer who travelled from Barcelona with EUR 200,000 in cash to purchase cryptocurrency was lured into a vacant former law office in central Jaén, held at gunpoint, zip-tied and robbed of the cash; two suspects were arrested in Jaén and Málaga in November 2024 with a revolver and hardware wallets.",
+        "url": "http://web.archive.org/web/20241203162240/https://www.diariojaen.es/jaen/dos-detenidos-por-robar-a-punta-de-pistola-200000-euros-en-jaen-JL10287943"
+      },
+      {
+        "label": "(original link)",
+        "url": "https://www.infobae.com/espana/agencias/2024/11/27/dos-detenidos-en-jaen-y-malaga-por-robar-200000-euros-a-punta-de-pistola/"
+      }
+    ]
+  },
+  {
+    "date": {
+      "raw": "2024",
+      "year": 2024
+    },
     "victim": "Unidentified man",
     "location": "Hebei, China",
     "description": "An OTC USDT trader meeting familiar buyers at a hotel had his 400,000 USDT transferred and cash seized; ten people identified through conversations, withdrawal records and CCTV were convicted of robbery with violence and sentenced to 8 to over 10 years, with USDT 53,262 seized restored. Neither the date nor jurisdiction was published.",
@@ -8008,6 +8334,25 @@
       {
         "label": "(original link)",
         "url": "https://www.bangkokpost.com/thailand/general/2735294/5-russians-arrested-in-crypto-abduction-case"
+      }
+    ]
+  },
+  {
+    "date": {
+      "raw": "February 2024",
+      "year": 2024
+    },
+    "victim": "Seven young people",
+    "location": "Setúbal, Portugal",
+    "description": "Three robbers aged 17 to 20 threatened and coerced seven youths in Setúbal into handing over their phone PINs and forced those holding cryptocurrency apps to transfer their funds; PSP police arrested all three suspects in March 2024.",
+    "links": [
+      {
+        "label": "Three robbers aged 17 to 20 threatened and coerced seven youths in Setúbal into handing over their phone PINs and forced those holding cryptocurrency apps to transfer their funds; PSP police arrested all three suspects in March 2024.",
+        "url": "http://web.archive.org/web/20250313195944/https://www.cmjornal.pt/portugal/detalhe/trio-ameaca-com-sovas-para-roubar-criptomoedas"
+      },
+      {
+        "label": "(original link)",
+        "url": "https://www.cmjornal.pt/portugal/detalhe/trio-ameaca-com-sovas-para-roubar-criptomoedas"
       }
     ]
   },
@@ -9099,6 +9444,25 @@
   },
   {
     "date": {
+      "raw": "August 7 2024",
+      "year": 2024
+    },
+    "victim": "53 y/o businessman",
+    "location": "Porto, Portugal",
+    "description": "A businessman carrying EUR 175,000 in cash to invest in cryptocurrencies met a supposed specialist near Boavista in Porto and rode with him toward Ramalde; the driver stopped along the way so two accomplices armed with knives could ambush the car and take the cash.",
+    "links": [
+      {
+        "label": "A businessman carrying EUR 175,000 in cash to invest in cryptocurrencies met a supposed specialist near Boavista in Porto and rode with him toward Ramalde; the driver stopped along the way so two accomplices armed with knives could ambush the car and take the cash.",
+        "url": "http://web.archive.org/web/20240824084310/https://www.cmjornal.pt/portugal/detalhe/empresario-fica-sem-saco-com-175-mil-euros"
+      },
+      {
+        "label": "(original link)",
+        "url": "https://www.cmjornal.pt/portugal/detalhe/empresario-fica-sem-saco-com-175-mil-euros"
+      }
+    ]
+  },
+  {
+    "date": {
       "raw": "August 11 2024",
       "year": 2024
     },
@@ -9193,6 +9557,25 @@
       "raw": "September 2024",
       "year": 2024
     },
+    "victim": "Taiwanese intermediary & Thai girlfriend",
+    "location": "Bangkok, Thailand",
+    "description": "When the final buyer vanished without paying after Vietnamese sellers sent 50,000 USDT during a Bangkok OTC deal, the sellers held 21-year-old Taiwanese intermediary Mr. Li and his girlfriend captive, taking him to a Suphan Buri warehouse where he was beaten with metal rods and a pistol and strangled with a rope until Thai police rescued the couple on September 20 and arrested nine suspects.",
+    "links": [
+      {
+        "label": "When the final buyer vanished without paying after Vietnamese sellers sent 50,000 USDT during a Bangkok OTC deal, the sellers held 21-year-old Taiwanese intermediary Mr. Li and his girlfriend captive, taking him to a Suphan Buri warehouse where he was beaten with metal rods and a pistol and strangled with a rope until Thai police rescued the couple on September 20 and arrested nine suspects.",
+        "url": "http://web.archive.org/web/20261001184117/https://www.cna.com.tw/news/asoc/202409270153.aspx"
+      },
+      {
+        "label": "(original link)",
+        "url": "https://www.khaosodenglish.com/news/crimecourtscalamity/crime-crime/2024/09/26/9-vietnamese-nabbed-for-kidnapping-thai-taiwanese-couple-52k-extortion/"
+      }
+    ]
+  },
+  {
+    "date": {
+      "raw": "September 2024",
+      "year": 2024
+    },
     "victim": "A 20 y/o man",
     "location": "Kyiv, Ukraine",
     "description": "Four men posing as police officers came to an online entrepreneur's home, accused him of treason over alleged cooperation with a Russian, and coerced him into transferring nearly UAH 10 million (~USD 250,000) in crypto, cashed out the same day. The four were notified of suspicion of group extortion under martial law in early September 2024, two held without bail; searches uncovered fake press and law-enforcement ID cards, ammunition and luxury cars.",
@@ -9276,6 +9659,29 @@
       {
         "label": "(original link)",
         "url": "https://www.khaosodenglish.com/news/crimecourtscalamity/2024/11/01/thai-police-gang-arrested-for-extorting-165k-in-crypto-from-expats/"
+      }
+    ]
+  },
+  {
+    "date": {
+      "raw": "October 19 2024",
+      "year": 2024
+    },
+    "victim": "Two Chinese businessmen",
+    "location": "Bangkok, Thailand",
+    "description": "After an acquaintance asked them to prepare THB 3 million in cash for a crypto exchange at their Huai Khwang property office, five gunmen stormed in, seized THB 3.2 million, abducted both men to Nakhon Nayok province and extorted 270,000 USDT borrowed from relatives before releasing them; two suspects including one victim's ex-wife were arrested. (second source)",
+    "links": [
+      {
+        "label": "After an acquaintance asked them to prepare THB 3 million in cash for a crypto exchange at their Huai Khwang property office, five gunmen stormed in, seized THB 3.2 million, abducted both men to Nakhon Nayok province and extorted 270,000 USDT borrowed from relatives before releasing them; two suspects including one victim's ex-wife were arrested.",
+        "url": "http://web.archive.org/web/20250812001324/https://www.bangkokpost.com/thailand/general/2888276/chinese-kidnap-suspect-caught-trying-to-leave-thailand"
+      },
+      {
+        "label": "(original link)",
+        "url": "https://www.bangkokpost.com/thailand/general/2888276/chinese-kidnap-suspect-caught-trying-to-leave-thailand"
+      },
+      {
+        "label": "(second source)",
+        "url": "https://www.khaosodenglish.com/news/2024/10/22/gang-member-nabbed-in-12m-baht-chinese-duo-ransom-case/"
       }
     ]
   },
@@ -9649,6 +10055,21 @@
       "raw": "December 2024",
       "year": 2024
     },
+    "victim": "Cryptocurrency holder",
+    "location": "Barcelona, Spain",
+    "description": "Opening his flat door to his companion, a Barcelona man was ambushed by three accomplices who handcuffed him, held a gun and a knife to his throat to force a cryptocurrency transfer and open a safe holding a hardware wallet worth ~EUR 8,000, leaving him unconscious; three suspects were remanded.",
+    "links": [
+      {
+        "label": "Opening his flat door to his companion, a Barcelona man was ambushed by three accomplices who handcuffed him, held a gun and a knife to his throat to force a cryptocurrency transfer and open a safe holding a hardware wallet worth ~EUR 8,000, leaving him unconscious; three suspects were remanded.",
+        "url": "https://www.poderjudicial.es/search/AN/openDocument/e36ff049a923f205a0a8778d75e36f0d/20250901"
+      }
+    ]
+  },
+  {
+    "date": {
+      "raw": "December 2024",
+      "year": 2024
+    },
     "victim": "27 y/o man",
     "location": "Ryazan, Russia",
     "description": "Two men who learned that a 27-year-old Ryazan crypto blogger held bitcoin followed him for months, then attacked him in his stairwell with a knife and a stun gun and forced him to transfer cryptocurrency worth about RUB 13.2 million.",
@@ -9866,6 +10287,21 @@
   },
   {
     "date": {
+      "raw": "December 22 2024",
+      "year": 2024
+    },
+    "victim": "Injemar depot & guard",
+    "location": "Hernandarias, Alto Paraná, Paraguay",
+    "description": "Four heavily armed men in black arrived in a van at the Injemar depot at 6:30 a.m., bound and locked guard Richard Garcete González in a restroom, and stole 136 stored bitcoin mining machines.",
+    "links": [
+      {
+        "label": "Four heavily armed men in black arrived in a van at the Injemar depot at 6:30 a.m., bound and locked guard Richard Garcete González in a restroom, and stole 136 stored bitcoin mining machines.",
+        "url": "https://www.ultimahora.com/roban-136-maquinas-mineradoras-de-un-deposito-en-hernandarias"
+      }
+    ]
+  },
+  {
+    "date": {
       "raw": "December 24 2024",
       "year": 2024
     },
@@ -9961,6 +10397,25 @@
   },
   {
     "date": {
+      "raw": "December 31 2024",
+      "year": 2024
+    },
+    "victim": "Deng",
+    "location": "Jingshan, Hubei, China",
+    "description": "Lured into a car during an in-person stablecoin sale, seller Deng was strangled and beaten on the head with an electric baton until he transferred his entire account balance plus 10,000 additional \"U coins\" (~CNY 72,000) before being dumped on an isolated road; the driver was sentenced to 7 years in July 2025.",
+    "links": [
+      {
+        "label": "Lured into a car during an in-person stablecoin sale, seller Deng was strangled and beaten on the head with an electric baton until he transferred his entire account balance plus 10,000 additional \"U coins\" (~CNY 72,000) before being dumped on an isolated road; the driver was sentenced to 7 years in July 2025.",
+        "url": "http://web.archive.org/web/20251215071334/https://www.thepaper.cn/newsDetail_forward_32169915"
+      },
+      {
+        "label": "(original link)",
+        "url": "https://www.thepaper.cn/newsDetail_forward_32169915"
+      }
+    ]
+  },
+  {
+    "date": {
       "raw": "2025",
       "year": 2025
     },
@@ -10032,6 +10487,29 @@
       {
         "label": "(original link)",
         "url": "https://cryptoast.fr/pere-influenceur-crypto-sequestre-soir-nouvel-an/"
+      }
+    ]
+  },
+  {
+    "date": {
+      "raw": "January 1 2025",
+      "year": 2025
+    },
+    "victim": "Edvard Sabirov & wife",
+    "location": "Dubai, United Arab Emirates",
+    "description": "Kazakh nationals broke into the rented Dubai villa of Finiko co-founder Edvard Sabirov in the early hours of New Year's Day, assaulting him and his wife, stealing ~USD 327,000 in cash and demanding control of Finiko's crypto wallets; one attacker received a life sentence in Dubai in March 2026 and three others were extradited. (second source)",
+    "links": [
+      {
+        "label": "Kazakh nationals broke into the rented Dubai villa of Finiko co-founder Edvard Sabirov in the early hours of New Year's Day, assaulting him and his wife, stealing ~USD 327,000 in cash and demanding control of Finiko's crypto wallets; one attacker received a life sentence in Dubai in March 2026 and three others were extradited.",
+        "url": "http://web.archive.org/web/20261224043131/https://www.azernews.az/events/269766.html"
+      },
+      {
+        "label": "(original link)",
+        "url": "https://www.azernews.az/events/269766.html"
+      },
+      {
+        "label": "(second source)",
+        "url": "https://kz.kursiv.media/2026-12-22/zhki-lyudi-dikogo-armana-vymogali-milliony-u-sozdateley-finiko-kak-shlo-delo-v-turcii-i-dubae/"
       }
     ]
   },
@@ -10716,6 +11194,29 @@
       {
         "label": "(original link)",
         "url": "https://decrypt.co/308472/police-investigating-amouranth-home-invasion-bitcoin"
+      }
+    ]
+  },
+  {
+    "date": {
+      "raw": "March 2 2025",
+      "year": 2025
+    },
+    "victim": "26 y/o trader",
+    "location": "Kathmandu, Nepal",
+    "description": "Lured to a Baneshwor restaurant with NPR 1.4 million in cash for a discounted crypto purchase, a 26-year-old trader was handcuffed and robbed of the money by police officers colluding with the fake seller; six suspects including three police and APF personnel were arrested two days later. (second source)",
+    "links": [
+      {
+        "label": "Lured to a Baneshwor restaurant with NPR 1.4 million in cash for a discounted crypto purchase, a 26-year-old trader was handcuffed and robbed of the money by police officers colluding with the fake seller; six suspects including three police and APF personnel were arrested two days later.",
+        "url": "http://web.archive.org/web/20260425025654/https://ekantipur.com/national/2025/03/05/6-arrested-including-3-policemen-for-robbing-cryptocurrency-traders-06-09.html"
+      },
+      {
+        "label": "(original link)",
+        "url": "https://ekantipur.com/national/2025/03/05/6-arrested-including-3-policemen-for-robbing-cryptocurrency-traders-06-09.html"
+      },
+      {
+        "label": "(second source)",
+        "url": "https://techpana.com/nepal-police-armed-police-involved-crypto-trader-robbery-14-lakh/"
       }
     ]
   },
@@ -11941,6 +12442,25 @@
   },
   {
     "date": {
+      "raw": "July 27 2025",
+      "year": 2025
+    },
+    "victim": "Two money changer employees",
+    "location": "Tuban, Bali, Indonesia",
+    "description": "Two PT Artha Jaya money-changer employees delivering IDR 191,150,000 in cash to a Tuban villa for a 12,050 USDT purchase were choked by an Azerbaijani customer and an Uzbek accomplice posing as an Interpol agent, who fled with the money on a motorcycle before both were captured and put on trial in Denpasar.",
+    "links": [
+      {
+        "label": "Two PT Artha Jaya money-changer employees delivering IDR 191,150,000 in cash to a Tuban villa for a 12,050 USDT purchase were choked by an Azerbaijani customer and an Uzbek accomplice posing as an Interpol agent, who fled with the money on a motorcycle before both were captured and put on trial in Denpasar.",
+        "url": "http://web.archive.org/web/20260616125809/https://bali.antaranews.com/berita/384125/polisi-ungkap-dua-wna-berbagi-peran-rampok-money-changer-di-kuta"
+      },
+      {
+        "label": "(original link)",
+        "url": "https://www.nusabali.com/berita/204178/perampok-pegawai-money-changer-terancam-dihukum-berat"
+      }
+    ]
+  },
+  {
+    "date": {
       "raw": "August 2025",
       "year": 2025
     },
@@ -12338,6 +12858,25 @@
       {
         "label": "(original link)",
         "url": "https://www.ynet.co.il/news/article/syf4n9xpxg"
+      }
+    ]
+  },
+  {
+    "date": {
+      "raw": "September 8 2025",
+      "year": 2025
+    },
+    "victim": "Xu & two companions",
+    "location": "Nan'an, Quanzhou, Fujian, China",
+    "description": "After sending 5 USDT as a test in a Nan'an tea shop, fake sellers flashed a police ID holder, threatened buyer Xu and two others with an electric baton and a screwdriver, locked them handcuffed in a restroom and fled with CNY 1.24 million in cash; the gang crashed while fleeing and all six defendants were sentenced to 7.5 to nearly 12 years. (second source)",
+    "links": [
+      {
+        "label": "After sending 5 USDT as a test in a Nan'an tea shop, fake sellers flashed a police ID holder, threatened buyer Xu and two others with an electric baton and a screwdriver, locked them handcuffed in a restroom and fled with CNY 1.24 million in cash; the gang crashed while fleeing and all six defendants were sentenced to 7.5 to nearly 12 years.",
+        "url": "https://data.110.com/a993631.html"
+      },
+      {
+        "label": "(second source)",
+        "url": "https://www.cnblogs.com/mspinpai/p/22924464"
       }
     ]
   },
@@ -13030,6 +13569,25 @@
       {
         "label": "(original link)",
         "url": "https://www.lejsl.com/faits-divers-justice/2025/11/24/une-nouvelle-tentative-d-enlevement-sur-fond-de-cryptomonnaie"
+      }
+    ]
+  },
+  {
+    "date": {
+      "raw": "November 23 2025",
+      "year": 2025
+    },
+    "victim": "Park Junsu",
+    "location": "Ho Chi Minh City, Vietnam",
+    "description": "Two South Korean employees beat, taped and threatened their boss Park Junsu in a Thanh My Tay apartment after he boasted of a large win, forcing him to transfer 249,410 USDT from his Bybit account before killing him and taking VND 819.8 million in cash; both suspects were arrested near the Cambodian border and indicted for murder and robbery.",
+    "links": [
+      {
+        "label": "Two South Korean employees beat, taped and threatened their boss Park Junsu in a Thanh My Tay apartment after he boasted of a large win, forcing him to transfer 249,410 USDT from his Bybit account before killing him and taking VND 819.8 million in cash; both suspects were arrested near the Cambodian border and indicted for murder and robbery.",
+        "url": "http://web.archive.org/web/20261223220441/https://news.tuoitre.vn/2-south-korean-men-charged-with-murdering-countryman-stealing-over-249000-usdt-103261222194416445.htm"
+      },
+      {
+        "label": "(original link)",
+        "url": "https://e.vnexpress.net/news/news/crime/two-south-koreans-accused-of-killing-boss-in-vietnam-after-he-boasted-of-big-gambling-win-5158968.html"
       }
     ]
   },
@@ -15558,6 +16116,29 @@
   },
   {
     "date": {
+      "raw": "June 27 2026",
+      "year": 2026
+    },
+    "victim": "Two cryptocurrency buyers",
+    "location": "Buenos Aires, Argentina",
+    "description": "Two men arriving at a Palermo building on Dorrego Avenue with USD 10,000 in cash for an arranged crypto purchase were confronted by three teenagers who pulled a pistol; spotting it was a plastic replica, one buyer fought back in the lobby and patrolling police arrested all three attackers on the spot. (second source)",
+    "links": [
+      {
+        "label": "Two men arriving at a Palermo building on Dorrego Avenue with USD 10,000 in cash for an arranged crypto purchase were confronted by three teenagers who pulled a pistol; spotting it was a plastic replica, one buyer fought back in the lobby and patrolling police arrested all three attackers on the spot.",
+        "url": "http://web.archive.org/web/20260728111815/https://www.infobae.com/sociedad/policiales/2026/07/06/intentaron-estafar-a-dos-turcos-con-una-falsa-operacion-de-criptomonedas-pero-las-victimas-les-propinaron-una-feroz-golpiza/"
+      },
+      {
+        "label": "(original link)",
+        "url": "https://www.infobae.com/sociedad/policiales/2026/07/06/intentaron-estafar-a-dos-turcos-con-una-falsa-operacion-de-criptomonedas-pero-las-victimas-les-propinaron-una-feroz-golpiza/"
+      },
+      {
+        "label": "(second source)",
+        "url": "https://www.cronica.com.ar/policiales/falsa-compra-de-criptomonedas-quisieron-robarle-10-mil-dolares-a-dos-ciudadanos-turcos/"
+      }
+    ]
+  },
+  {
+    "date": {
       "raw": "June 29 2026",
       "year": 2026
     },
@@ -16708,17 +17289,55 @@
       "raw": "December 12 2026",
       "year": 2026
     },
-    "victim": "18 y/o student",
+    "victim": "18 y/o man",
     "location": "Antony, Hauts-de-Seine, France",
-    "description": "Abducted by car in Antony, an 18-year-old student was held overnight in a basement in Épinay-sur-Seine, stripped, slashed with a box cutter and threatened with death over a supposed cryptocurrency fortune he did not have before escaping with EUR 300 stolen from his bank account; six suspects were indicted.",
+    "description": "Student was held overnight in a basement in Épinay-sur-Seine, stripped, slashed with a box cutter, burned with oil, and threatened with death over a supposed cryptocurrency fortune he did not have before escaping with EUR 300 stolen from his bank account; six suspects were indicted.",
     "links": [
       {
-        "label": "Abducted by car in Antony, an 18-year-old student was held overnight in a basement in Épinay-sur-Seine, stripped, slashed with a box cutter and threatened with death over a supposed cryptocurrency fortune he did not have before escaping with EUR 300 stolen from his bank account; six suspects were indicted.",
+        "label": "Student was held overnight in a basement in Épinay-sur-Seine, stripped, slashed with a box cutter, burned with oil, and threatened with death over a supposed cryptocurrency fortune he did not have before escaping with EUR 300 stolen from his bank account; six suspects were indicted.",
         "url": "http://web.archive.org/web/20261217182658/https://www.franceinfo.fr/faits-divers/enlevements/un-jeune-homme-enleve-sequestre-et-violente-sur-fond-de-cryptomonnaies-dans-les-hauts-de-seine_8328588.html"
       },
       {
         "label": "(original link)",
         "url": "https://www.franceinfo.fr/faits-divers/enlevements/un-jeune-homme-enleve-sequestre-et-violente-sur-fond-de-cryptomonnaies-dans-les-hauts-de-seine_8328588.html"
+      }
+    ]
+  },
+  {
+    "date": {
+      "raw": "December 17 2026",
+      "year": 2026
+    },
+    "victim": "Couple in their 60s",
+    "location": "Tyresö, Stockholm, Sweden",
+    "description": "Intruders broke into a couple's villa overnight and held them for hours, tying them up and cutting them with a knife before fleeing in the couple's car. The prosecutor confirmed the robbers were after cryptocurrency; one suspect has since been detained.",
+    "links": [
+      {
+        "label": "Intruders broke into a couple's villa overnight and held them for hours, tying them up and cutting them with a knife before fleeing in the couple's car. The prosecutor confirmed the robbers were after cryptocurrency; one suspect has since been detained.",
+        "url": "https://archive.is/iPeMI"
+      },
+      {
+        "label": "(original link)",
+        "url": "https://www.sverigesradio.se/artikel/par-ranat-i-tyreso-garningsmannen-sokte-kryptovaluta"
+      }
+    ]
+  },
+  {
+    "date": {
+      "raw": "December 18 2026",
+      "year": 2026
+    },
+    "victim": "Man and woman",
+    "location": "Gothenburg, Västra Götaland, Sweden",
+    "description": "Several attackers rang the doorbell of a home in Johanneberg, grabbed and beat the man who answered, then fled before police arrived. Police are investigating attempted kidnapping and an aggravated weapons offence, and a man in his 20s was later arrested in Belgium; according to sources cited by Aftonbladet, police suspect the attackers were after cryptocurrency and had bought cable ties the day before.",
+    "links": [
+      {
+        "label": "Several attackers rang the doorbell of a home in Johanneberg, grabbed and beat the man who answered, then fled before police arrived. Police are investigating attempted kidnapping and an aggravated weapons offence, and a man in his 20s was later arrested in Belgium; according to sources cited by Aftonbladet, police suspect the attackers were after cryptocurrency and had bought cable ties the day before.",
+        "url": "https://archive.is/LyMK3"
+      },
+      {
+        "label": "(original link)",
+        "url": "https://www.aftonbladet.se/nyheter/a/r8WVWw/ranforsok-i-goteborg"
       }
     ]
   }

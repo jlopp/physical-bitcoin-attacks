@@ -672,6 +672,23 @@ GEO = {
     "Lund, Sweden": ("Lund", "", "Sweden", "SE", 55.70, 13.19),
     "Tenhult, Jönköping, Sweden": ("Tenhult", "Jönköping", "Sweden", "SE", 57.72, 14.32),
     "Daejeon, South Korea": ("Daejeon", "", "South Korea", "KR", 36.35, 127.39),
+    # ---- Added with the 2026-12-27 upstream cross-check ----
+    "Esenler, Istanbul, Turkey": ("Esenler (Istanbul)", "", "Turkey", "TR", 41.04, 28.88),
+    "Kuala Lumpur, Malaysia": ("Kuala Lumpur", "", "Malaysia", "MY", 3.14, 101.69),
+    "L'Hospitalet de Llobregat, Barcelona, Spain": ("L'Hospitalet de Llobregat", "Catalonia", "Spain", "ES", 41.36, 2.10),
+    "Viladecans, Barcelona, Spain": ("Viladecans", "Catalonia", "Spain", "ES", 41.31, 2.01),
+    "Juja, Kiambu County, Kenya": ("Juja", "Kiambu County", "Kenya", "KE", -1.10, 37.01),
+    "Cullera, Valencia, Spain": ("Cullera", "Valencian Community", "Spain", "ES", 39.16, -0.25),
+    "Nules, Castellón, Spain": ("Nules", "Valencian Community", "Spain", "ES", 39.85, -0.15),
+    "Jaén, Andalusia, Spain": ("Jaén", "Andalusia", "Spain", "ES", 37.77, -3.79),
+    "Setúbal, Portugal": ("Setúbal", "", "Portugal", "PT", 38.52, -8.89),
+    "Porto, Portugal": ("Porto", "", "Portugal", "PT", 41.15, -8.61),
+    "Jingshan, Hubei, China": ("Jingshan", "Hubei", "China", "CN", 31.02, 113.12),
+    "Kathmandu, Nepal": ("Kathmandu", "", "Nepal", "NP", 27.70, 85.32),
+    "Tuban, Bali, Indonesia": ("Tuban", "Bali", "Indonesia", "ID", -8.74, 115.17),
+    "Nan'an, Quanzhou, Fujian, China": ("Nan'an (Quanzhou)", "Fujian", "China", "CN", 24.96, 118.39),
+    "Tyresö, Stockholm, Sweden": ("Tyresö", "Stockholm", "Sweden", "SE", 59.24, 18.23),
+    "Gothenburg, Västra Götaland, Sweden": ("Gothenburg", "Västra Götaland", "Sweden", "SE", 57.71, 11.97),
 }
 
 
